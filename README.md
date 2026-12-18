@@ -28,6 +28,9 @@
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white">
   <img alt="Codex" src="https://img.shields.io/badge/Codex-412991?style=flat-square">
   <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white">
+  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white">
+  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logo=opencode&logoColor=white">
+  <img alt="Grok" src="https://img.shields.io/badge/Grok-555555?style=flat-square">
 </p>
 
 ### 📊 GitHub & coding activity
