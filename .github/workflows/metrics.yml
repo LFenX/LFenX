@@ -219,54 +219,31 @@ jobs:
             };
             const compact = value => new Intl.NumberFormat('en', {notation: 'compact', maximumFractionDigits: 1}).format(value);
             const fields = [
-              `Total: ${duration(data.total_seconds)}`, `Today: ${duration(data.today_seconds)}`,
-              `Daily average: ${duration(data.daily_average)}`, `Active days: ${data.active_days} / 7`,
-              `Best day: ${data.best_day.name}`, `Best day time: ${duration(data.best_day.seconds)}`,
-              `AI line changes: ${compact(data.ai.ai_additions + data.ai.ai_deletions)}`,
-              `Human line changes: ${compact(data.ai.human_additions + data.ai.human_deletions)}`,
-              `AI added / removed: ${compact(data.ai.ai_additions)} / ${compact(data.ai.ai_deletions)}`,
-              `Human added / removed: ${compact(data.ai.human_additions)} / ${compact(data.ai.human_deletions)}`,
-              `AI input tokens: ${compact(data.ai.ai_input_tokens)}`, `Cached input: ${compact(data.ai.ai_cached_input_tokens)}`,
-              `AI output tokens: ${compact(data.ai.ai_output_tokens)}`, `AI sessions: ${compact(data.ai.ai_sessions)}`,
-              `AI prompts: ${compact(data.ai.ai_prompt_events_total)}`, `Estimated AI cost: $${data.ai.ai_model_total_cost.toFixed(2)}`,
-              `Prompt characters: ${compact(data.ai.ai_prompt_length_sum)}`,
-              `Average prompt: ${Math.round(data.ai.ai_prompt_events_total ? data.ai.ai_prompt_length_sum / data.ai.ai_prompt_events_total : 0)} chars`
+              `Total: ${duration(data.total_seconds)}`, `Daily average: ${duration(data.daily_average)}`,
+              `Active days: ${data.active_days} / 7`, `Best day: ${duration(data.best_day.seconds)} (${data.best_day.name.slice(5)})`,
+              `AI line changes: ${compact(data.ai.ai_additions + data.ai.ai_deletions)}`, `AI sessions: ${compact(data.ai.ai_sessions)}`
             ];
+            // Keep the card short: only the most used entries of each distribution are shown.
+            const topEntries = 5;
             const modelTotal = data.models.reduce((sum, model) => sum + model.lines, 0);
-            const costTotal = data.models.reduce((sum, model) => sum + model.cost, 0);
             const charts = [
-              ['Language activity', data.languages], ['Code editors', data.editors],
-              ['Operating systems', data.os], ['Activity categories', data.categories],
-              ['Active projects', data.projects], ['Daily activity', data.daily],
-              ['AI models by line changes', data.models.map(model => ({name: model.name, percent: modelTotal ? model.lines * 100 / modelTotal : 0}))],
-              ['Estimated AI cost by model', data.models.map(model => ({name: model.name, percent: costTotal ? model.cost * 100 / costTotal : 0, cost: model.cost}))]
+              ['Top languages', data.languages.slice(0, topEntries)],
+              ['Top code editors', data.editors.slice(0, topEntries)],
+              ['Top AI models (line changes)', data.models.slice(0, topEntries)
+                .map(model => ({name: model.name, percent: modelTotal ? model.lines * 100 / modelTotal : 0}))],
+              ['Daily activity', data.daily.map(day => ({...day, name: day.name.slice(5)}))]
             ];
             const layout = {heading: 24, field: 20, chartGap: 12, chartHeading: 24, entry: 20, top: 12, bottom: 8};
             let sectionHeight = layout.heading + Math.ceil(fields.length / 2) * layout.field;
             const chartMarkup = [];
-            function projectLines(name) {
-              const lines = [];
-              let line = '', width = 0;
-              for (const character of name) {
-                const size = /[^\u0000-\u007f]/u.test(character) ? 14 : /[MW@#%]/.test(character) ? 12 : /[ilI.,'|! ]/.test(character) ? 4 : 9;
-                if (line && width + size > 95) { lines.push(line); line = ''; width = 0; }
-                line += character; width += size;
-              }
-              if (line || !lines.length) lines.push(line);
-              return lines;
-            }
             for (let index = 0; index < charts.length; index += 2) {
               const pair = charts.slice(index, index + 2);
-              const pairHeights = pair.map(([title, entries]) => entries.length ? entries.reduce((sum, item) =>
-                sum + (title === 'Active projects' ? projectLines(item.name).length : 1) * layout.entry, 0) : layout.entry);
-              sectionHeight += layout.chartGap + layout.chartHeading + Math.max(...pairHeights);
+              sectionHeight += layout.chartGap + layout.chartHeading + Math.max(...pair.map(([, entries]) => Math.max(entries.length, 1) * layout.entry));
               chartMarkup.push(`<div class="waka-chart-row">${pair.map(([title, entries]) =>
                 `<div class="waka-chart"><h3>${escape(title)}</h3><div class="waka-bars">${entries.length ? entries.map(item => {
                   const percent = Math.max(0, Math.min(100, item.percent));
-                  const value = item.cost === undefined ? `${percent.toFixed(2)}%` : `$${item.cost.toFixed(2)}`;
-                  const lines = title === 'Active projects' ? projectLines(item.name) : [item.name];
-                  const nameStyle = title === 'Active projects' ? ' style="white-space:normal;overflow:visible;text-overflow:clip"' : '';
-                  return `<div class="entry" style="height:${lines.length * layout.entry}px" title="${escape(item.seconds === undefined ? value : duration(item.seconds))}"><span class="name" title="${escape(item.name)}"${nameStyle}>${lines.map(escape).join('<br/>')}</span><span class="waka-track"><span class="waka-bar" style="width:${percent.toFixed(4)}%"></span></span><span class="value">${escape(value)}</span></div>`;
+                  const value = `${percent.toFixed(2)}%`;
+                  return `<div class="entry" title="${escape(item.seconds === undefined ? value : duration(item.seconds))}"><span class="name" title="${escape(item.name)}">${escape(item.name)}</span><span class="waka-track"><span class="waka-bar" style="width:${percent.toFixed(4)}%"></span></span><span class="value">${escape(value)}</span></div>`;
                 }).join('') : '<div class="waka-empty">No activity in this period</div>'}</div></div>`
               ).join('')}</div>`);
             }
@@ -308,7 +285,7 @@ jobs:
               revision = commit.sha;
             }
             core.setOutput('revision', revision);
-            core.info(`Published WakaTime summaries: ${duration(data.total_seconds)} including today; ${charts.length} complete distributions; ${data.projects.length} active projects; original two-column layout.`);
+            core.info(`Published WakaTime summaries: ${duration(data.total_seconds)} including today; ${charts.length} focused charts (top ${topEntries} entries each).`);
 
       - name: Add generated metrics to the profile
         if: steps.credentials.outputs.available == 'true'
