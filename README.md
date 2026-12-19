@@ -31,6 +31,7 @@
   <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white">
   <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logo=opencode&logoColor=white">
   <img alt="Grok" src="https://img.shields.io/badge/Grok-555555?style=flat-square">
+  <img alt="DeepSeek" src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white">
 </p>
 
 ### 📊 GitHub & coding activity
