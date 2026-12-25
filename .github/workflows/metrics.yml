@@ -233,7 +233,10 @@ jobs:
                 .map(model => ({name: model.name, percent: modelTotal ? model.lines * 100 / modelTotal : 0}))],
               ['Daily activity', data.daily.map(day => ({...day, name: day.name.slice(5)}))]
             ];
-            const layout = {heading: 24, field: 20, chartGap: 12, chartHeading: 24, entry: 20, top: 12, bottom: 8};
+            const layout = {heading: 24, field: 20, chartGap: 12, chartHeading: 24, entry: 20, top: 6, bottom: 8};
+            // Wide layout: GitHub stats on the left, the WakaTime section in a column on the right.
+            const card = {github: 480, gap: 20, waka: 440};
+            const width = card.github + card.gap + card.waka;
             let sectionHeight = layout.heading + Math.ceil(fields.length / 2) * layout.field;
             const chartMarkup = [];
             for (let index = 0; index < charts.length; index += 2) {
@@ -248,7 +251,8 @@ jobs:
               ).join('')}</div>`);
             }
             const style = `<style id="wakatime-summary-style" type="text/css"><![CDATA[
-            .wakatime-summary{display:block!important;box-sizing:border-box;margin:${layout.top}px 0 0!important;padding:0!important;height:${sectionHeight}px;font-family:inherit;font-size:13px;line-height:20px;color:inherit}
+            .items-wrapper{position:relative;width:${card.github}px}
+            .wakatime-summary{display:block!important;box-sizing:border-box;position:absolute;left:${card.github + card.gap}px;top:${layout.top}px;width:${card.waka}px;margin:0!important;padding:0!important;height:${sectionHeight}px;font-family:inherit;font-size:13px;line-height:20px;color:inherit}
             .wakatime-summary h2{height:${layout.heading}px;line-height:${layout.heading}px;padding:0!important;margin:0!important;font-size:16px;font-weight:400;color:#00f}
             .wakatime-summary .waka-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}
             .wakatime-summary .waka-field{height:${layout.field}px;line-height:${layout.field}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -262,12 +266,12 @@ jobs:
             .wakatime-summary .waka-empty{height:${layout.entry}px;line-height:${layout.entry}px;font-size:12px}
             ]]></style>`;
             const markup = `<!-- WAKATIME:START --><section class="wakatime-summary"><h2>WakaTime (last 7 days, including today)</h2><div class="waka-fields">${fields.map(field => `<div class="waka-field" title="${escape(field)}">${escape(field)}</div>`).join('')}</div>${chartMarkup.join('')}</section><!-- WAKATIME:END -->`;
-            const height = baseHeight + layout.top + sectionHeight + layout.bottom;
+            const height = Math.max(baseHeight, layout.top + sectionHeight + layout.bottom);
             svg = svg.replace(/<svg\b[^>]*>/, tag => {
-              let updated = tag.replace(/\bwidth="\d+"/, 'width="480"').replace(/\bheight="\d+"/, `height="${height}"`);
+              let updated = tag.replace(/\bwidth="\d+"/, `width="${width}"`).replace(/\bheight="\d+"/, `height="${height}"`);
               updated = updated.replace(/\sviewBox="[^"]*"/, '');
               if (!updated.includes('data-wakatime-base-height=')) updated = updated.replace(/>$/, ` data-wakatime-base-height="${baseHeight}">`);
-              return updated.replace(/>$/, ` viewBox="0 0 480 ${height}">`);
+              return updated.replace(/>$/, ` viewBox="0 0 ${width} ${height}">`);
             }).replace('</defs>', `</defs>${style}`).replace('<footer', `${markup}<footer`);
             if (!svg.includes('class="wakatime-summary"') || !svg.includes(`Total: ${duration(data.total_seconds)}`)) {
               throw new Error('The completed WakaTime card did not pass its content check.');
