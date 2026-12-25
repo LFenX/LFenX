@@ -4,7 +4,7 @@
 
 **Building with AI · Driven by curiosity · Powered by code**
 
-[![Website](https://img.shields.io/badge/Website-lfen.ink-0366d6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lfen.ink)
+[![Website](https://img.shields.io/badge/Website-lfen.ink-0366d6?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjxwYXRoIGQ9Ik0xMiAyYTE1IDE1IDAgMCAxIDQgMTAgMTUgMTUgMCAwIDEtNCAxMCAxNSAxNSAwIDAgMS00LTEwIDE1IDE1IDAgMCAxIDQtMTB6Ii8%2BPC9zdmc%2B)](https://lfen.ink)
 [![GitHub followers](https://img.shields.io/github/followers/LFenX?label=Followers&style=for-the-badge&logo=github&color=24292e)](https://github.com/LFenX?tab=followers)
 
 </div>
