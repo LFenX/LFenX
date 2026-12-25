@@ -95,6 +95,8 @@
   </tr>
 </table>
 
+<sub>…just kidding, this table is mostly me showing off 🙃 — but I really have worked with every one of them.</sub>
+
 ### 📊 GitHub & coding activity
 
 <div align="center">
