@@ -11,9 +11,9 @@
 
 ### 🧭 About me
 
-- 🤖 I build with AI, driven by curiosity and a passion for coding.
-- 🎮 Exploring AI-driven possibilities in **gaming**, **productivity**, and **learning**.
-- 🌐 More about me and my projects at **[lfen.ink](https://lfen.ink)**.
+- 🤖 A builder at heart: I use AI to take ideas from a rough thought to something people use every day.
+- 🔍 Curious about how AI changes the way people work, learn, and make decisions.
+- 🌐 Notes and projects at **[lfen.ink](https://lfen.ink)**.
 
 ### 🛠️ Tech stack
 
