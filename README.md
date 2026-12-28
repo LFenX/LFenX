@@ -66,7 +66,7 @@
 
 <div align="center">
 
-![GitHub metrics](https://raw.githubusercontent.com/LFenX/LFenX/426456b711d579be768774eeae63548e3f10607d/github-metrics.svg)
+![GitHub metrics](https://raw.githubusercontent.com/LFenX/LFenX/5d3874f1eab5df439bab8e2c3c9619066f506ebb/github-metrics.svg)
 
 <sub>Refreshed daily by GitHub Actions · GitHub stats + WakaTime (last 7 days)</sub>
 
