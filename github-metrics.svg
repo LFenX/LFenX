@@ -1,21 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="512" class=" no-animations" data-wakatime-base-height="512" viewBox="0 0 940 512">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="512" class=" no-animations">
     <defs>
         <style/>
-    </defs><style id="wakatime-summary-style" type="text/css"><![CDATA[
-.items-wrapper{position:relative;width:480px}
-.wakatime-summary{display:block!important;box-sizing:border-box;position:absolute;left:500px;top:6px;width:440px;margin:0!important;padding:0!important;height:396px;font-family:inherit;font-size:13px;line-height:20px;color:inherit}
-.wakatime-summary h2{height:24px;line-height:24px;padding:0!important;margin:0!important;font-size:16px;font-weight:400;color:#00f}
-.wakatime-summary .waka-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}
-.wakatime-summary .waka-field{height:20px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.wakatime-summary .waka-chart-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px;margin-top:12px}
-.wakatime-summary h3{height:24px;line-height:24px;margin:0!important;padding:0!important;font-size:13px;font-weight:400;color:#00f}
-.wakatime-summary .entry{display:grid;grid-template-columns:minmax(0,95px) minmax(0,1fr) 43px;column-gap:4px;height:20px;line-height:20px;margin:0;padding:0;align-items:center}
-.wakatime-summary .name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.wakatime-summary .value{text-align:right;white-space:nowrap;font-size:11px}
-.wakatime-summary .waka-track{display:block;height:7px;border-radius:2px;background:rgba(68,149,74,.12)}
-.wakatime-summary .waka-bar{display:block;height:7px;border-radius:2px;background:#44954a}
-.wakatime-summary .waka-empty{height:20px;line-height:20px;font-size:12px}
-]]></style>
+    </defs>
     <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}svg.calendar{margin-left:13px;margin-top:4px}.field.license.details{display:flex;justify-content:space-between}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}.no-animations *{transition-delay:0s!important;transition-duration:0s!important;animation-delay:-.0001s!important;animation-duration:0s!important;animation-play-state:paused!important;caret-color:transparent!important}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
@@ -44,15 +30,15 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
@@ -83,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            7878 Commits
+                            7891 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -108,7 +94,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
                             </svg>
-                            7891 issue comments
+                            7925 issue comments
                         </div>
                     </section>
                     <section>
@@ -185,7 +171,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    4.96 GB used
+                                    4.95 GB used
                                 </div>
                             </section>
                             <section>
@@ -233,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.20224531486113" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="185.20224531486113" y="0" width="105.50380817206377" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="290.70605348692493" y="0" width="79.2227162363336" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="369.9287697232585" y="0" width="42.97915232224004" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="412.9079220454985" y="0" width="26.100471602173535" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="439.008393647672" y="0" width="13.73522295092115" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="452.7436165985932" y="0" width="4.958262598182293" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="457.70187919677545" y="0" width="2.298120803224492" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.24102865401878" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="185.24102865401878" y="0" width="105.48773885178822" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="290.728767505807" y="0" width="79.2106497979523" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="369.93941730375934" y="0" width="42.97443536353307" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="412.9138526672924" y="0" width="26.09649623062264" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="439.0103488979151" y="0" width="13.734372922858716" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="452.7447218207738" y="0" width="4.9575074035492195" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="457.702229224323" y="0" width="2.297770775677063" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -252,7 +238,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>40.26%</div>
+                                <div>40.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -298,7 +284,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>22.94%</div>
+                                <div>22.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -337,7 +323,10 @@
                     </section>
                 </div>
             </section>
-            <!-- WAKATIME:START --><section class="wakatime-summary"><h2>WakaTime (last 7 days, including today)</h2><div class="waka-fields"><div class="waka-field" title="Total: 155 hrs 27 mins">Total: 155 hrs 27 mins</div><div class="waka-field" title="Daily average: 22 hrs 12 mins">Daily average: 22 hrs 12 mins</div><div class="waka-field" title="Active days: 7 / 7">Active days: 7 / 7</div><div class="waka-field" title="Best day: 23 hrs 59 mins (12-25)">Best day: 23 hrs 59 mins (12-25)</div><div class="waka-field" title="AI line changes: 18.3K">AI line changes: 18.3K</div><div class="waka-field" title="AI sessions: 84">AI sessions: 84</div></div><div class="waka-chart-row"><div class="waka-chart"><h3>Top languages</h3><div class="waka-bars"><div class="entry" title="136 hrs 46 mins"><span class="name" title="Other">Other</span><span class="waka-track"><span class="waka-bar" style="width:87.9900%"></span></span><span class="value">87.99%</span></div><div class="entry" title="8 hrs 28 mins"><span class="name" title="Markdown">Markdown</span><span class="waka-track"><span class="waka-bar" style="width:5.4532%"></span></span><span class="value">5.45%</span></div><div class="entry" title="6 hrs 55 mins"><span class="name" title="Text">Text</span><span class="waka-track"><span class="waka-bar" style="width:4.4512%"></span></span><span class="value">4.45%</span></div><div class="entry" title="56 mins"><span class="name" title="Python">Python</span><span class="waka-track"><span class="waka-bar" style="width:0.6080%"></span></span><span class="value">0.61%</span></div><div class="entry" title="44 mins"><span class="name" title="TypeScript">TypeScript</span><span class="waka-track"><span class="waka-bar" style="width:0.4738%"></span></span><span class="value">0.47%</span></div></div></div><div class="waka-chart"><h3>Top code editors</h3><div class="waka-bars"><div class="entry" title="99 hrs 17 mins"><span class="name" title="Antigravity Desktop">Antigravity Desktop</span><span class="waka-track"><span class="waka-bar" style="width:63.8698%"></span></span><span class="value">63.87%</span></div><div class="entry" title="50 hrs 12 mins"><span class="name" title="Codex Vscode">Codex Vscode</span><span class="waka-track"><span class="waka-bar" style="width:32.3017%"></span></span><span class="value">32.30%</span></div><div class="entry" title="2 hrs 7 mins"><span class="name" title="Cursor">Cursor</span><span class="waka-track"><span class="waka-bar" style="width:1.3670%"></span></span><span class="value">1.37%</span></div><div class="entry" title="1 hrs 55 mins"><span class="name" title="Codex CLI">Codex CLI</span><span class="waka-track"><span class="waka-bar" style="width:1.2390%"></span></span><span class="value">1.24%</span></div><div class="entry" title="1 hrs 0 mins"><span class="name" title="Codex">Codex</span><span class="waka-track"><span class="waka-bar" style="width:0.6513%"></span></span><span class="value">0.65%</span></div></div></div></div><div class="waka-chart-row"><div class="waka-chart"><h3>Top AI models (line changes)</h3><div class="waka-bars"><div class="entry" title="89.29%"><span class="name" title="Gemini">Gemini</span><span class="waka-track"><span class="waka-bar" style="width:89.2933%"></span></span><span class="value">89.29%</span></div><div class="entry" title="6.03%"><span class="name" title="Grok">Grok</span><span class="waka-track"><span class="waka-bar" style="width:6.0300%"></span></span><span class="value">6.03%</span></div><div class="entry" title="3.35%"><span class="name" title="GPT">GPT</span><span class="waka-track"><span class="waka-bar" style="width:3.3506%"></span></span><span class="value">3.35%</span></div><div class="entry" title="1.33%"><span class="name" title="Cursor">Cursor</span><span class="waka-track"><span class="waka-bar" style="width:1.3261%"></span></span><span class="value">1.33%</span></div></div></div><div class="waka-chart"><h3>Daily activity</h3><div class="waka-bars"><div class="entry" title="23 hrs 59 mins"><span class="name" title="12-25">12-25</span><span class="waka-track"><span class="waka-bar" style="width:15.4388%"></span></span><span class="value">15.44%</span></div><div class="entry" title="23 hrs 59 mins"><span class="name" title="12-26">12-26</span><span class="waka-track"><span class="waka-bar" style="width:15.4388%"></span></span><span class="value">15.44%</span></div><div class="entry" title="23 hrs 59 mins"><span class="name" title="12-27">12-27</span><span class="waka-track"><span class="waka-bar" style="width:15.4388%"></span></span><span class="value">15.44%</span></div><div class="entry" title="23 hrs 59 mins"><span class="name" title="12-28">12-28</span><span class="waka-track"><span class="waka-bar" style="width:15.4388%"></span></span><span class="value">15.44%</span></div><div class="entry" title="21 hrs 2 mins"><span class="name" title="12-29">12-29</span><span class="waka-track"><span class="waka-bar" style="width:13.5306%"></span></span><span class="value">13.53%</span></div><div class="entry" title="23 hrs 59 mins"><span class="name" title="12-30">12-30</span><span class="waka-track"><span class="waka-bar" style="width:15.4388%"></span></span><span class="value">15.44%</span></div><div class="entry" title="14 hrs 25 mins"><span class="name" title="12-31">12-31</span><span class="waka-track"><span class="waka-bar" style="width:9.2752%"></span></span><span class="value">9.28%</span></div></div></div></div></section><!-- WAKATIME:END --><footer><span>Last updated 31 Dec 2026, 14:26:47 (Singapore time, UTC+08:00)</span></footer>
+            <footer>
+                
+                <span>Last updated 1 Jan 2027, 14:58:35 (timezone Asia/Singapore) with lowlighter/metrics@3.34.0-beta</span>
+            </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
     </foreignObject>
